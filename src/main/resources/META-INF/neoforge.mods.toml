@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="authmod"
+version="1.0.0"
+displayName="AuthMod"
+description='''
+100% server-side authentication mod for NeoForge 1.21.1 with PBKDF2 hashing, spawn isolation, inventory hiding, and brute-force protection.
+'''
+
+[[dependencies.authmod]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="SERVER"
+
+[[dependencies.authmod]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.22)"
+ordering="NONE"
+side="SERVER"
